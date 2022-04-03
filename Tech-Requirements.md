@@ -1,0 +1,1 @@
+The Requirements of technology in the game regarding what is needed to be put in, and how. Should be mostly touched by Patrick.
