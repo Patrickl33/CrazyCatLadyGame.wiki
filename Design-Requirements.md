@@ -1,0 +1,1 @@
+The main design elements that are needed, what other elements are needed to add to this. Jess should be working on this page mostly. 
