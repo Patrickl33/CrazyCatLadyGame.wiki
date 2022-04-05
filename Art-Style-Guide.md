@@ -1,5 +1,6 @@
 What art is needed, how it will be created. This page should be mostly done by Vanessa.
 
+# Required
 ...
 
 # Poly Count
