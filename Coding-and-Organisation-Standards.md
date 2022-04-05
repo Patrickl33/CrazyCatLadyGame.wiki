@@ -38,5 +38,18 @@ When creating a new prefab breakable object, there must be an empty gameobject w
 * the broken object.
 The breakable object must be set to active while broken object must be set to inactive. The breakable object must be placed in first position of the BreakObject parent to find its place in an array, while the broken object must be placed in the second position.<br/>
 If the object is also to be knocked, then its tag must be set to 'finish'.
+### Pickup Objects
+When creating a new prefab object that is to be picked up, it is to be an empty gameobject with a spriterenderer added to it. There should also be a Box Collider attached and a rigdbody. Finally, there should be a PickupItem script attached. The 'Where Held Variable should be filled by 'Playerfolder > Player > Hold'. The code does not automatically fulfill this at the moment.
+### Knockable Objects
+Knockable objects should be any mesh required with a rigidbody attached, as well as 2 Box Colliders. One of these box colliders should be larger than the mesh and also set to be a trigger. 
+### Player
+This section will under construction for a while. <br/>
+To create and edit the PlayerFolder prefab, there should be an empty gameobject to act as the player controller's container. Inside of that, there should be an empty gameobject with a spriterenderer attached(this will be referred to as the sprite). This should have two children in this order:
+1. Hold
+2. Main Camera<br/>
+Attached to the sprite should be two box colliders - one bigger than the other that is set to be a trigger (this will help with knocking). The sprite object should also have a rigidbody attached. There also need to be two scripts attached to the sprite:
+* Movement
+* Knocks
+The child Hold should be placed beside the sprite in a manner that would mean other sprites will be colliding with it. The child Main Camera should be the only camera in the scene.
 
 The Requirements of technology in the game regarding what is needed to be put in, and how. Should be mostly touched by Patrick.
