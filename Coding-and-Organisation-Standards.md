@@ -16,7 +16,7 @@ Methods in scripts should maintain a Pascal Case format.<br/>
 * amountOfCatsPresent() X
 * AmountOfCatsPresent() O
 
-## Scripts
+### Scripts
 Scripts should be titled accurately, in Pascal Case format. The title should describe the function accurately.<br/>
 **Ex:**
 * DoThing X
