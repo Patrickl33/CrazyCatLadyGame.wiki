@@ -1,1 +1,28 @@
-Style guide and other things involving the game for Jessica to fill out.
+# Game Concept
+
+***
+
+
+# Feature Set
+
+***
+
+
+# Genre and Target Audience
+
+***
+
+
+# Game Flow
+
+***
+
+
+# Look and Feel
+
+***
+
+
+# Project Scope
+
+***
