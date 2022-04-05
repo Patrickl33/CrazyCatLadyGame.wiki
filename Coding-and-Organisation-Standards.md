@@ -1,4 +1,5 @@
 # Code
+Code is to be done in C# and shaders are to be constructed through a mix of visual scripting and HLSL coding.
 ## Naming Conventions
 ### Variables
 Variables in scripts should maintain a camel Case format.<br/>
@@ -15,6 +16,15 @@ Methods in scripts should maintain a Pascal Case format.<br/>
 * amountOfCatsPresent() X
 * AmountOfCatsPresent() O
 
+## Scripts
+Scripts should be titled accurately, in Pascal Case format. The title should describe the function accurately.<br/>
+**Ex:**
+* DoThing X
+* breakobject X
+* Breakobject X
+* breakObject X
+* doThing X
+* BreakObject O
 
 # In Unity
 Things that happen in unity outside of coding itself.
