@@ -51,5 +51,10 @@ Attached to the sprite should be two box colliders - one bigger than the other t
 * Movement
 * Knocks
 The child Hold should be placed beside the sprite in a manner that would mean other sprites will be colliding with it. The child Main Camera should be the only camera in the scene.
+### Enemy
+To create an Enemy prefab, there should be an empty gameobject as a container with the script Enemy attached. The first child in this Enemy Folder should be a sprite with a box collider, rigidbody, and Enemy1 script attached.<br/>
+The rest of the children can then be empty gameobjects. These are 'points'. They determine where an Enemy will patrol. Points are simple transforms with box colliders set to be triggers attached.
+**Patrols**
+As many points as needed for the patrol can be added to the prefab, as long as they come in child slots starting at 2. There should not be a point where the Enemy starts, this will send them to their second point instead of their first. If there is to be an enemy that patrols two points, make sure they are off the screen when the level starts so that they will not be seen moving to their first position as they should be placed a slight amount away from it. Make sure that a patrol will not end up making the Enemy intersect with another point while moving as this can mess things up.
 
 The Requirements of technology in the game regarding what is needed to be put in, and how. Should be mostly touched by Patrick.
