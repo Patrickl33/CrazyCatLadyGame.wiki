@@ -1,10 +1,18 @@
 # Code
 ## Naming Conventions
-Scripts should maintain a Pascal formatting.
+Variables in scripts should maintain a camel Case format.
 ### Ex:
 * Activepoints X
 * activepoints X
 * activePoints O
+
+Methods in scripts should maintain a Pascal Case format.
+### Ex:
+* AmountofCatsPresent X
+* Amountofcatspresent X
+* amountOfCatsPresent X
+* AmountOfCatsPresent O
+
 
 # In Unity
 ## Sprites
