@@ -29,4 +29,23 @@
 
 
 # 2D Assets (Pixel Art)
-...
+## Level 1
+* Milk
+* Vase
+* Hair ties
+* Brush
+## Level 2
+* Socks
+* Cardboard boxes
+* Screwdriver
+* Birds
+* Laptop
+## Level 3
+* Garbage misc. (Can, Bag, Rubbish & Dumpster Bin)
+* Stinky fish
+* Ball
+* 2 Mice
+* Cardboard box
+
+
+
