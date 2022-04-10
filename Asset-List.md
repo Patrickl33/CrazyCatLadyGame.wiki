@@ -1,4 +1,5 @@
 # 3D Assets
+## Level 1
 1. Fridge
 2. Bed
 3. Countertops x4 (Depending on size)
@@ -14,6 +15,17 @@
 13. Coffee table
 14. Sink
 15. Door
+## Level 2
+1. Town clock
+2. Shop
+3. Produce baskets in front of the shop
+4. Cafe tables
+5. Cafe chairs (probably based on the other chair mesh)
+6. Benches
+7. A cafe building (does not need to be entered)
+8. Other buildings to go around the square to stop players from wandering out
+9. Construction site things
+
 
 
 # 2D Assets (Pixel Art)
