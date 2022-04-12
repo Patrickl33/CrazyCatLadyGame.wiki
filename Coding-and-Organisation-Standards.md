@@ -70,6 +70,14 @@ As many points as needed for the patrol can be added to the prefab, as long as t
 This is under construction.<br/>
 **Chasing**<br/>
 This is under construction<br/>
+### Dialogue
+Dialogue is used minimally, so there are two ways to trigger it. 
+1. Loading in on level
+2. Colliding with a _ prefab<br/>
+Dialogue objects require that the scene's dialogue text object be placed into the public variable 'dialogueText'. Under the 'The Dialogue' drop-down menu, open the 'sentences' menu, and add as many members of the array (with +) as there are boxes-worth of text. <Br/>
+When using a collision trigger dialogue, always ensure that the collider is on the same y level as the player. 
+### Cat
+When putting together a Cat prefab for a level, one must ensure that a GameManager is also in the scene. The UI must also be set up. Underneath "WhatToGet", one must place the sprites (as UI images) as children. In the GameManager, one must set up the Missions script to have each of the items that are required to win the level. On the Cat script, the nextLVL int must be set to the next level in Scenes In Build.
 
 
 The Requirements of technology in the game regarding what is needed to be put in, and how. Should be mostly touched by Patrick.
