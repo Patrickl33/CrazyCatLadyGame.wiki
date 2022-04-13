@@ -27,7 +27,8 @@ Scripts should be titled accurately, in Pascal Case format. The title should des
 * BreakObject O
 
 # In Unity
-Things that happen in unity outside of coding itself.
+Things that happen in unity outside of coding itself.<br/>
+PLAYER MUST BE TAGGED WITH PLAYER
 ## Sprites
 Sprites are applied to an empty gameobject with a sprite-render.<br/>
 Import sprites into the game by copying it into the Sprites folder.<br/>
