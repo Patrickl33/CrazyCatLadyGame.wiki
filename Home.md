@@ -1,2 +1,4 @@
-Welcome to the CrazyCatLadyGame wiki!
-This is the game's home page. Ace should write this out, explaining what the game is and what it entails. Should be general.
+Welcome to the Crazy Cat Lady Game wiki!
+The Crazy Cat Lady is single player timed level-based game. In this game the player is old lady who is lonely and bored after loosing her husband. To help her cope and for something to do the little old lady decides that she will collect all the stray cats from around the town. But the cats will not just come along the player will have to again their affection by going around the town to collect objects of the cats desires. However the towns people who do love the little old lady know that her actions are not normal therefor they try to stop her from carrying out her quests.
+
+Each level of the game will take place is a different part of the town. This means that the player will be traveling around the village and moving to a different area for each level. The first Level will be a tutorial level that that would only take the player a few minutes to complete. In this level the player will be told what to do, how to move as well as other instructions. The objects that the players will have to collect will be placed in obvious places so the player will be able to pick up the game easier. 
