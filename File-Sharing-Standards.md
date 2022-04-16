@@ -13,6 +13,7 @@ With the pixel art, it is sent onto GitHub as a . PSD file for our Tech Lead to 
 
 # Naming Standards
 Example of the Item pickup. PSD files:
-Bird.psd
-Vase.psd
-VaseBroken.psd
+
+* Bird.psd
+* Vase.psd
+* VaseBroken.psd
