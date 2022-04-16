@@ -9,10 +9,34 @@ The genre of this game is an RPG with a small puzzle element to progress the sto
 Tags: Puzzle, Role Playing Game (RPG), casual, family-friendly, funny, indie, cute, cats, controller, single-player. 
 
 # Game Flow
-
+...
 
 # Look and Feel
+Bright and colourful with a 3D environment and 2D pixel art for the characters and anything the player interacts with so knowing what is and isn’t interactable is intuitive to the player. It is reminiscent of the Pokemon black and white game that mixes 3D and 2D elements like how we are doing for Crazy Cat Lady.
 
+Screens and Menus:
+	
+        Title Screen:
+	        * New Game – Starts a New Game
+		* Load Game – Loads a previous Saved Game (if there is a saved file on the game)
+                * Options – Opens another screen with a volume slider, resolution and graphics selection.
+	
+        Game Screen:
+                * Timer – With numbers counting down for each level, also a clock UI showing the different 
+                 times of the day that progress with each level of the game. 
+                * Mission Box – To tell the player what item they need to find to complete the quest for the 
+                 cat.
+                * Dialogue Box – To communicate to the player about the missions and story of the game.
+	        * Map screen – A picture of the map and an icon of grandma’s face to represent where she is in 
+                the world along with cat paw prints to signify that the level is completed.
+	
+        Pause Menu:
+		* Save – To then load later in the main menu.
+		* Options – Opens another screen with a volume slider, resolution and graphics selection.
+		Quit – To return to the menu screen.
+        
+        Game Over Screen:  When the timer runs out to signify that the player has lost with a restart button to 
+        start again from where the player has saved.
 
 # Project Scope
 First Semester
