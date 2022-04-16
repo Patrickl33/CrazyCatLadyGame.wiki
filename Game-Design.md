@@ -9,7 +9,7 @@ The genre of this game is an RPG with a small puzzle element to progress the sto
 Tags: Puzzle, Role Playing Game (RPG), casual, family-friendly, funny, indie, cute, cats, controller, single-player. 
 
 # Game Flow
-...
+Start in the main menu, once hit ‘new game’ the game will start with a cutscene of the old lady just doing something in her house then suddenly a cat comes into her house. The old lady is now being played by you will interact with the cat who acts as your tutorial to the controls and will start your first mission to give the cat some milk. You must search around the house to find the milk and bring it to the cat before the timer runs out. Once you complete the mission the player can progress to the next level.
 
 # Look and Feel
 Bright and colourful with a 3D environment and 2D pixel art for the characters and anything the player interacts with so knowing what is and isn’t interactable is intuitive to the player. It is reminiscent of the Pokemon black and white game that mixes 3D and 2D elements like how we are doing for Crazy Cat Lady.
