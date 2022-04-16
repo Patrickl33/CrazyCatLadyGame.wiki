@@ -1,5 +1,5 @@
 # Game Concept
-“Crazy Cat Lady” is a single-player RPG game that is 3D with 2D pixel art elements. The goal is to complete tasks for the cats within a time to become friends with them, if fail to meet the time deadline, the cats will run away signalling a game over. These tasks are grabbing items around the town and giving them to the cats. Once you complete all the tasks for the cats you’ll receive a reward.
+“Crazy Cat Lady” is a single-player RPG game that is 3D with 2D pixel art elements. The goal is to complete tasks for the cats within a time to become friends with them, if fail to meet the time deadline, the cats will run away signalling a game over. These tasks are grabbing items around the town and giving them to the cats. Once you complete all the tasks for the cats you’ll receive a reward at the end of the day.
 
 # Feature Set
 Timed game mode, level progression system, low-poly graphics, top-down/isometric view, single player.
