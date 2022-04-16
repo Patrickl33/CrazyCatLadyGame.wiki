@@ -21,6 +21,7 @@ First Semester
 * Have a functional working first level in the game (MVP).
 * Gameplay testing.
 * Reflect and review the MVP to see for changes and issue tracking based on the testing.
+
 Second Semester
 * Create the 9 levels of the game along with a map for the players to use.
 * Pause menu.
