@@ -24,7 +24,7 @@ First Semester
 
 Second Semester
 * Create the 9 levels of the game along with a map for the players to use.
-* Pause menu.
+* Pause menu functional and polished.
 * Polish already made assets and code, and create new polished assets that will be needed in the future levels.
 * Obtain or create sound effects and music.
 * Create cover art for the menu screen.
