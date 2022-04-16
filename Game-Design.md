@@ -14,7 +14,7 @@ Tags: Puzzle, Role Playing Game (RPG), casual, family-friendly, funny, indie, cu
 # Look and Feel
 Bright and colourful with a 3D environment and 2D pixel art for the characters and anything the player interacts with so knowing what is and isn’t interactable is intuitive to the player. It is reminiscent of the Pokemon black and white game that mixes 3D and 2D elements like how we are doing for Crazy Cat Lady.
 
-Screens and Menus:
+Screens and Menus
 	
         Title Screen:
 	        * New Game – Starts a New Game
