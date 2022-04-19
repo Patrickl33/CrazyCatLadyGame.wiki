@@ -7,7 +7,7 @@
 ![Colour 4](https://user-images.githubusercontent.com/101613064/163674504-597c474c-ed70-4686-9d1c-71044bc86569.png)
 
 # Cats
-![Cat1](https://user-images.githubusercontent.com/62198400/163946615-e4090406-7156-42ec-8334-b92aa4b0c228.jpg)
+![Cat1](https://user-images.githubusercontent.com/62198400/163946710-7915aeae-b454-44ae-ba98-988e3f2529e9.jpg)
 
 
 # Level/Maps
