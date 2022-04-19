@@ -7,10 +7,17 @@
 ![Colour 4](https://user-images.githubusercontent.com/101613064/163674504-597c474c-ed70-4686-9d1c-71044bc86569.png)
 
 # Cats
-...
+![Cat1](https://user-images.githubusercontent.com/62198400/163946615-e4090406-7156-42ec-8334-b92aa4b0c228.jpg)
+
 
 # Level/Maps
-...
+![Map1](https://user-images.githubusercontent.com/62198400/163946506-a063119c-97ff-4a6b-9867-15bf9dafceaf.jpg)
+![Map2](https://user-images.githubusercontent.com/62198400/163946526-f8414666-ed60-405d-be47-d4669aa76b17.jpg)
+![Map3](https://user-images.githubusercontent.com/62198400/163946533-5ba73b56-bc01-41b4-b68a-bb4e33d307d9.jpg)
+![Map4](https://user-images.githubusercontent.com/62198400/163946538-44ecb2ff-bc04-4a28-82ab-9df607fbf02b.jpg)
+![Map5](https://user-images.githubusercontent.com/62198400/163946548-c9970f32-dbcc-41e8-9fdf-5c44b7b083b9.jpg)
+![Map6](https://user-images.githubusercontent.com/62198400/163946558-72fe3763-13fd-4c24-bcaf-093170a286b6.jpg)
+
 
 # UI
 ...
