@@ -23,7 +23,7 @@ House interior floor
 market floor
 town square floor
 
-#Visual style reference
+# Visual style reference
 The visual style of this game, its 3d and 2d assets are to draw heavy influence from the Pokémon game Black and White
 Bright simple colours, simple textures, and an overall cute aesthetic.
 
