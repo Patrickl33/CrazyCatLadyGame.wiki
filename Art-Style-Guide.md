@@ -9,23 +9,16 @@ Cat - 10 for each level
 NPC's - Male adult, Female adult, Shop keeper, Café staff, 2 children, Policeman/woman, big and small dog.
 
 In each level there are a number of items to collect, they each consist of a singular sprite image. for each level there are approxmiately 5 items
-the items are;
-Milk, vase, hair ties, brush, socks, cardboard boxes, screwdriver, birds, lapop, garbage, stinky fish, ball, mice.
-some items are to be used multiple times, or have 2 variants of the same item. 
-
+Refer to Asset list for items.
 Other miscellaneous items to decorate the level scene are also done in 2D, anything non item related such as paintings, tableware, boxes, flowers, bushes, rugs ect.
 
 The 3d art
 For the 3d assets simple textures are needed, flat simple gradient colours, no texturing, minimal shading. each face and object will only have up to 5 colours on one surface. (again refer to how Pokémon Black and White texture their buildings in game)
-Each building, peice of furniture will have a single colour texture, no normals or other texture maps as it adds unnecessary noise and ruins the visual style that it is aiming for.
-
-list of 3d assets to texture;
-Fridge, bed, countertop, stove, table, chairs, microwave, toilet, bath, bedside table, couch, fireplace, table large, sink, door, walls.
-houses (5), town clock, food shop, produce baskets, café shop, outdoor tables and chairs, park benches, construction site, cones scaffolding.
+Each building, piece of furniture will have a single colour texture, no normals or other texture maps as it adds unnecessary noise and ruins the visual style that it is aiming for. (refer to Asset list for 3d items to texture)
 
 Other art
-a list for extra assests that will be needed in each level, floors and other
-Floor for each level, one large plane is placed on the bottom of each level which is to be textured at a higher level than the buildings or characters but isnt high res and stil has no normals or other maps. 
+a list for extra asests that will be needed in each level, floors and other
+Floor for each level, one large plane is placed on the bottom of each level which is to be textured at a higher level than the buildings or characters but isn't high res and stil has no normals or other maps. 
 House interior floor
 market floor
 town square floor
