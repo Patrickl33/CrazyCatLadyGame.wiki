@@ -36,6 +36,8 @@ The visual style of this game, its 3d and 2d assets are to draw heavy influence 
 * Characters = 32x50 px
 * Cats = 32x32 px
 * Item Pickups = 32x32 px
+![image](https://user-images.githubusercontent.com/71696233/167449848-fdebeebd-1d32-48e3-8ce2-5b643dce108f.png)
+
 
 # Pixel Art Colour Limit
 Note: There is no pure black used whatsoever in the game. 
