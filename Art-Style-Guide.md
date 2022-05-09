@@ -31,6 +31,9 @@ The visual style of this game, its 3d and 2d assets are to draw heavy influence 
 # Poly Count
 * Trees and Props = 500 and below
 * Houses 100 and below
+here's a visual example of the interior assets showing their low poly's
+![image](https://user-images.githubusercontent.com/71696233/167450802-8d289f40-f587-4396-a352-2baa6346ab2c.png)
+
 
 # Pixel Art Dimensions
 * Characters = 32x50 px
