@@ -47,3 +47,8 @@ Note: There is no pure black used whatsoever in the game.
 * Characters = 32 Maximum
 * Cats = 16 Maximum
 * Item Pickup = 8 Maximum
+
+# 3D texturing Guide
+image to how 3D objects should be textured
+![texturing guide](https://user-images.githubusercontent.com/71696233/169638293-b2791842-b68d-4a80-8627-138ce1bfc004.png)
+
