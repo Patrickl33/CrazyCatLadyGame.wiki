@@ -19,7 +19,7 @@
 ![Map6](https://user-images.githubusercontent.com/62198400/163946558-72fe3763-13fd-4c24-bcaf-093170a286b6.jpg)
 
 
-# Level/Maps Plans (That are more likely be implemented into the final build)
+# Level/Maps Plans
 ![IMG_0994](https://user-images.githubusercontent.com/101613064/170811222-7e43209c-81d1-40cc-9d8b-5bf0fd3f2ed3.jpg)
 ![IMG_0995](https://user-images.githubusercontent.com/101613064/170811226-e02fb136-3296-4713-99cf-0189616a8883.jpg)
 ![IMG_0996](https://user-images.githubusercontent.com/101613064/170811229-3a7d0aeb-a962-4e50-9e8a-fc8ff5cec38f.jpg)
