@@ -24,3 +24,6 @@
 9 - The animation for Granny is too fast but her movement is too slow (Low Priority)
 
 10 - Cannot give the cat the broken vase in test level (Low Priority)
+
+
+# Issue Tracking Last Updated 28/05/2022
