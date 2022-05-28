@@ -1,11 +1,11 @@
 # Semester 1
-## What went well
+## What went well:
 
 
-## What didn't go so well
+## What didn't go so well:
 
 
-## What you would have done differently
+## What you would have done differently:
 ### Producer - Ace
 (Insert here)
 ### Tech Lead - Patrick
@@ -17,13 +17,13 @@
 
 
 # Semester 2
-## What went well
+## What went well:
 
 
-## What didn't go so well
+## What didn't go so well:
 
 
-## What you would have done differently
+## What you would have done differently:
 ### Producer
 (Insert here)
 ### Tech Lead
