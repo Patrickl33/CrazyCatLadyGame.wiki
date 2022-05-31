@@ -13,9 +13,9 @@
 * easy and good style research and design, due to clear references 
 
 ## What didn't go so well:
-*Having to adjust models to fit into unity this came with having to learn more about unity
-*Having the survey website crash half way through our testing
-*The sound did not work for the testing
+* Having to adjust models to fit into unity this came with having to learn more about unity
+* Having the survey website crash half way through our testing
+* The sound did not work for the testing
 * The whole did not know how to use the Git which meant that some members were behind
 
 
