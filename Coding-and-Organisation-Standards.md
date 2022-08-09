@@ -46,7 +46,7 @@ GameManager.cs should be kept in Assets
 ### Breakable Objects
 When creating a new prefab breakable object, there must be an empty gameobject with a collider trigger on it. This is then parent to two other gameobjects:
 * the breakable object, and
-* the broken object.
+* the broken object.</br>
 The breakable object must be set to active while broken object must be set to inactive. The breakable object must be placed in first position of the BreakObject parent to find its place in an array, while the broken object must be placed in the second position.<br/>
 If the object is also to be knocked, then its tag must be set to 'finish'.
 ### Pickup Objects
