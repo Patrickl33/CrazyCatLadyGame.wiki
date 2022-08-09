@@ -55,13 +55,13 @@ When creating a new prefab object that is to be picked up, it is to be an empty 
 Knockable objects should be any mesh required with a rigidbody attached, as well as 2 Box Colliders. One of these box colliders should be larger than the mesh and also set to be a trigger. 
 ### Player
 This section will under construction for a while. <br/>
-To create and edit the PlayerFolder prefab, there should be an empty gameobject to act as the player controller's container. Inside of that, there should be an empty gameobject with a spriterenderer attached(this will be referred to as the sprite). This should have two children in this order:
+To create and edit the PlayerFolder prefab, there should be an empty gameobject to act as the player controller's container. PlayerFolder remains empty while holding Player as a child. Player should contain 7 component: Transform, Box collider, Box Collider that is larger and set to a trigger, a rigidbody with full rotational constraints, the movement script, the knocks script, and the animovement script. Player should then contain three children:
 1. Hold
-2. Main Camera<br/>
-Attached to the sprite should be two box colliders - one bigger than the other that is set to be a trigger (this will help with knocking). The sprite object should also have a rigidbody attached. There also need to be two scripts attached to the sprite:
-* Movement
-* Knocks
-The child Hold should be placed beside the sprite in a manner that would mean other sprites will be colliding with it. The child Main Camera should be the only camera in the scene.
+2. Sprite (with the player sprites attached.)
+3. Main Camera<br/>
+The child "Hold" of the Player object should be empty other than the transform. The Hold transform should be set so that any sprites will look like they are touching the player's main sprite if they are the child of Hold.<br/>
+The child "Sprite" of the Player object should contain four components: Transform, Sprite Renderer with the appropriate player sprite, Animator with Controller "Front", and the Animovement script. This object should be rotated so that it is facing toward the camera child so as to avoid flatness. <br/>
+The Main Camera should be at a generally high angle compared to the rest of the level. The camera should always be located so that the sprites do not feel too flat. 
 ### Enemy
 To create an Enemy prefab, there should be an empty gameobject as a container with the script Enemy attached. The first child in this Enemy Folder should be a sprite with a box collider, rigidbody, and Enemy1 script attached.<br/>
 The rest of the children can then be empty gameobjects. These are 'points'. They determine where an Enemy will patrol. Points are simple transforms with box colliders set to be triggers attached.<br/>
