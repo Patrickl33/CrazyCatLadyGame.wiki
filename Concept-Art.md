@@ -23,6 +23,8 @@
 ![IMG_0994](https://user-images.githubusercontent.com/101613064/170811222-7e43209c-81d1-40cc-9d8b-5bf0fd3f2ed3.jpg)
 ![IMG_0995](https://user-images.githubusercontent.com/101613064/170811226-e02fb136-3296-4713-99cf-0189616a8883.jpg)
 ![IMG_0996](https://user-images.githubusercontent.com/101613064/170811229-3a7d0aeb-a962-4e50-9e8a-fc8ff5cec38f.jpg)
+NOTE - Updated Plans to be implemented as final:
+![Level Designs Updated](https://user-images.githubusercontent.com/101613064/185528670-6170b0bd-f7a9-499a-b7f5-fd9520637ce1.jpg)
 
 
 # UI
