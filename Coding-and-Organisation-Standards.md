@@ -72,9 +72,10 @@ This is under construction.<br/>
 **Chasing**<br/>
 This is under construction<br/>
 ### Dialogue
-Dialogue is used minimally, so there are two ways to trigger it. 
+Dialogue is used minimally, so there are three ways to trigger it. 
 1. Loading in on level
 2. Colliding with a _ prefab<br/>
+3. Being close to the speaker and pressing E (interaction)<br/>
 Dialogue objects require that the scene's dialogue text object be placed into the public variable 'dialogueText'. Under the 'The Dialogue' drop-down menu, open the 'sentences' menu, and add as many members of the array (with +) as there are boxes-worth of text. <Br/>
 When using a collision trigger dialogue, always ensure that the collider is on the same y level as the player. 
 ### Cat
