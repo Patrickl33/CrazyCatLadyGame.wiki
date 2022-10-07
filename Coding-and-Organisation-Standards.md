@@ -69,7 +69,7 @@ The rest of the children can then be empty gameobjects. These are 'points'. They
 **Patrols**<br/>
 As many points as needed for the patrol can be added to the prefab, as long as they come in child slots starting at 2. There should not be a point where the Enemy starts, this will send them to their second point instead of their first. If there is to be an enemy that patrols two points, make sure they are off the screen when the level starts so that they will not be seen moving to their first position as they should be placed a slight amount away from it. Make sure that a patrol will not end up making the Enemy intersect with another point while moving as this can mess things up. The speed variable changes how fast Enemies move through their patrols and chase. <br/>
 **Cone of Vision**<br/>
-This is under construction.<br/>
+The cone of vision is an empty gameobject that is a child of the enemy's main movement element - a sibling of the sprite. It needs a collider set to be a trigger, and the Enemy2 script applied to it. This element rotates depending on the motion of the movement agent, and detects what the enemy sees. It only happens on the patrol enemy.
 **Chasing**<br/>
 This is under construction<br/>
 ### Dialogue
