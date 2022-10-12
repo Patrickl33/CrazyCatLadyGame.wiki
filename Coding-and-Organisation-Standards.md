@@ -63,7 +63,14 @@ The child "Hold" of the Player object should be empty other than the transform. 
 The child "Sprite" of the Player object should contain four components: Transform, Sprite Renderer with the appropriate player sprite, Animator with Controller "Front", and the Animovement script. This object should be rotated so that it is facing toward the camera child so as to avoid flatness. <br/>
 The Main Camera should be at a generally high angle compared to the rest of the level. The camera should always be located so that the sprites do not feel too flat. 
 ### Enemy
+**Enemy Animations**<br/>
+Animators should be applied to the top of the hierarchy of an enemy. The appropriate character's animation controller should then be added. The animation controller should contain four animation clips - Front, Back, Left, Right. Each animation should contain five keyframes at intervals of 15 from each other up to the 60 second mark. The first, third, and fifth keyframe should be with both feet down regardless of the direction that they are facing. These keyframes should be changing the sprite of the first child of the highest part of the hierarchy's sprite renderer. ![animator](https://user-images.githubusercontent.com/101612940/195281191-9b25652b-4020-4919-a0c6-4a8d1b514d5c.PNG)
+The animation controller should look something like this. 
+
+
 The Enemy prefab is under massive construction at the moment - adding navmesh to the enemies.<br/>
+![animator](https://user-images.githubusercontent.com/101612940/195281191-9b25652b-4020-4919-a0c6-4a8d1b514d5c.PNG)
+
 To create an Enemy prefab, there should be an empty gameobject as a container with the script Enemy attached. The first child in this Enemy Folder should be a sprite with a box collider, rigidbody, and Enemy1 script attached.<br/>
 The rest of the children can then be empty gameobjects. These are 'points'. They determine where an Enemy will patrol. Points are simple transforms with box colliders set to be triggers attached.<br/>
 **Patrols**<br/>
