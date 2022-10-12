@@ -65,10 +65,19 @@ The Main Camera should be at a generally high angle compared to the rest of the 
 ### Enemy
 **Enemy Animations**<br/>
 Animators should be applied to the top of the hierarchy of an enemy. The appropriate character's animation controller should then be added. The animation controller should contain four animation clips - Front, Back, Left, Right. Each animation should contain five keyframes at intervals of 15 from each other up to the 60 second mark. The first, third, and fifth keyframe should be with both feet down regardless of the direction that they are facing. These keyframes should be changing the sprite of the first child of the highest part of the hierarchy's sprite renderer. ![animator](https://user-images.githubusercontent.com/101612940/195281191-9b25652b-4020-4919-a0c6-4a8d1b514d5c.PNG)
-The animation controller should look something like this. 
+The animation controller should look something like this, as which animation is playing will be controlled by script. All animations should be on the baselayer of the animation controller. Visual order does not particularly matter, as long as things are still readable, and the clips are appropriately titled. When creating the clips for the left and right animations, please make sure to flip which sprites you are using from your character as the way this game works is technically opposite to how transforms typically would. <br/>
 
 
 The Enemy prefab is under massive construction at the moment - adding navmesh to the enemies.<br/>
+The patrol enemy Prefab should look like this in hierarchy:
+![patrolprefab](https://user-images.githubusercontent.com/101612940/195282641-2973d2e3-dd6b-4e87-9817-fdff3b7b07f8.PNG)
+![patrolprefab1](https://user-images.githubusercontent.com/101612940/195282859-c586f826-abc3-484e-b2c7-1038c494c788.PNG)
+![patrolprefab2](https://user-images.githubusercontent.com/101612940/195282979-ae0da4b0-513d-4814-a049-6284d34ff4c5.PNG)
+![patrolprefab3](https://user-images.githubusercontent.com/101612940/195283130-6f8c8855-764a-4d61-871a-9b440cc8c58f.PNG)
+![patrolprefab4](https://user-images.githubusercontent.com/101612940/195283232-dac63fbc-e00e-4566-8a0e-f2cae4f3af7b.PNG)
+![patrolprefab6](https://user-images.githubusercontent.com/101612940/195283415-14726484-95d0-49dd-8b26-4a9666f6692f.PNG)
+![patrolprefab7](https://user-images.githubusercontent.com/101612940/195283511-d56cd104-963c-44b9-97de-adfae9ca531c.PNG)
+With variable amount of points over 2.<br/>
 
 To create an Enemy prefab, there should be an empty gameobject as a container with the script Enemy attached. The first child in this Enemy Folder should be a sprite with a box collider, rigidbody, and Enemy1 script attached.<br/>
 The rest of the children can then be empty gameobjects. These are 'points'. They determine where an Enemy will patrol. Points are simple transforms with box colliders set to be triggers attached.<br/>
