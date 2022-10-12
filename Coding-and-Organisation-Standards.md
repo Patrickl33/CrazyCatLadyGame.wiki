@@ -69,7 +69,6 @@ The animation controller should look something like this.
 
 
 The Enemy prefab is under massive construction at the moment - adding navmesh to the enemies.<br/>
-![animator](https://user-images.githubusercontent.com/101612940/195281191-9b25652b-4020-4919-a0c6-4a8d1b514d5c.PNG)
 
 To create an Enemy prefab, there should be an empty gameobject as a container with the script Enemy attached. The first child in this Enemy Folder should be a sprite with a box collider, rigidbody, and Enemy1 script attached.<br/>
 The rest of the children can then be empty gameobjects. These are 'points'. They determine where an Enemy will patrol. Points are simple transforms with box colliders set to be triggers attached.<br/>
